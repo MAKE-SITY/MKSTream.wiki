@@ -16,31 +16,31 @@ Oh, and I also like to write press-releases in what I call "Oprah-speak" for mai
 Once the project moves into development, the press release can be used as a touchstone; a guiding light. The product team can ask themselves, "Are we building what is in the press release?" If they find they're spending time building things that aren't in the press release (overbuilding), they need to ask themselves why. This keeps product development focused on achieving the customer benefits and not building extraneous stuff that takes longer to build, takes resources to maintain, and doesn't provide real customer benefit (at least not enough to warrant inclusion in the press release).
  -->
  
-### Heading ###
+#### Heading ####
   > P2P file sharing web app
 
-## Sub-Heading ##
+#### Sub-Heading ###
   > A fast and modern way to share any kind of data for everyone
 
-## Summary ##
+#### Summary ####
   > We are using bleeding-edge WebRTC technology to make a fast and simple web app for sharing any kind of file. Anyone will be able to visit our web app, create a chatroom and begin sharing data immediately.
 
-## Problem ##
+#### Problem ####
   > Traditional file sharing is slow. It requires either native desktop programs or clunky online download managers that have to transmit data via servers.
 
-## Solution ##
+#### Solution ####
   > Using WebRTC technology developed by Google, Microsoft and other major companies, we are making a peer-to-peer file sharing system that will work in the browser that is much faster than traditional file sharing services.  
 
-## Quote from You ##
+#### Quote from You ####
   > "File sharing limited only by the speed of light" - Simon D. (Full Stack Developer)
 
-## How to Get Started ##
+#### How to Get Started ####
   > [Open our app]
   > Navigate to our website. If you wish, select a nickname and then a room will be formed. A link will be provided for you, which you can send to anyone you wish to share data with. Once they click on the link, they will join the room you are in, and you will be free to chat and exchange files.
 
-## Customer Quote ##
+#### Customer Quote ####
   > "Damn, that was fast!" - Simôn D. (Empty Stack Developer)
 
-## Closing and Call to Action ##
+#### Closing and Call to Action ####
   > Begin your first data transfer now by [opening our app].
   > If you wish to contribute, check out our [contribution guide].
