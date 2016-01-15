@@ -52,4 +52,3 @@ Update your branch by pushing to it:
 
 Make a pull request to the development branch.
 Then make a pull request to the development branch for review. 
-
