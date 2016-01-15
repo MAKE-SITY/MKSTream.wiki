@@ -1,4 +1,4 @@
-# Project Name #
+# MKSTream #
 
 <!-- 
 > This material was originally posted [here](http://www.quora.com/What-is-Amazons-approach-to-product-development-and-product-management). It is reproduced here for posterities sake.
@@ -17,28 +17,30 @@ Once the project moves into development, the press release can be used as a touc
  -->
  
 ## Heading ##
-  > Name the product in a way the reader (i.e. your target customers) will understand.
+  > P2P file sharing web app
 
 ## Sub-Heading ##
-  > Describe who the market for the product is and what benefit they get. One sentence only underneath the title.
+  > A fast and modern way to share any kind of data for everyone
 
 ## Summary ##
-  > Give a summary of the product and the benefit. Assume the reader will not read anything else so make this paragraph good.
+  > We are using bleeding-edge WebRTC technology to make a fast and simple web app for sharing any kind of file. Anyone will be able to visit our web app, create a chatroom and begin sharing data immediately.
 
 ## Problem ##
-  > Describe the problem your product solves.
+  > Traditional file sharing is slow. It requires either native desktop programs or clunky online download managers that have to transmit data via servers.
 
 ## Solution ##
-  > Describe how your product elegantly solves the problem.
+  > Using WebRTC technology developed by Google, Microsoft and other major companies, we are making a peer-to-peer file sharing system that will work in the browser that is much faster than traditional file sharing services.  
 
 ## Quote from You ##
-  > A quote from a spokesperson in your company.
+  > "File sharing limited only by the speed of light" - Simon D. (Full Stack Developer)
 
 ## How to Get Started ##
-  > Describe how easy it is to get started.
+  > [Open our app]
+  > Navigate to our website. If you wish, select a nickname and then a room will be formed. A link will be provided for you, which you can send to anyone you wish to share data with. Once they click on the link, they will join the room you are in, and you will be free to chat and exchange files.
 
 ## Customer Quote ##
-  > Provide a quote from a hypothetical customer that describes how they experienced the benefit.
+  > "Damn, that was fast!" - Simôn D. (Empty Stack Developer)
 
 ## Closing and Call to Action ##
-  > Wrap it up and give pointers where the reader should go next.
+  > Begin your first data transfer now by [opening our app].
+  > If you wish to contribute, check out our [contribution guide].
