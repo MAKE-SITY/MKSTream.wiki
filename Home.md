@@ -48,11 +48,12 @@ Use the following two commands to rebase your changes on top of the up to date r
 	git fetch upstream
 	git rebase upstream/development
 
-	-----------------------------------------
+
 Having trouble rebasing? 
 Try this:
 git pull --rebase upstream development
-	-----------------------------------------
+
+
 Push to your fork.
 Update your branch by pushing to it: 
 	git push origin [your branch name]
