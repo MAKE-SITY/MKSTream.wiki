@@ -1,7 +1,7 @@
 commit message structure: [subject of change] added x to x.js
 
 Example messages:
-[feat] Added HTML and styling to groupCreationView.js
+[\feat] Added HTML and styling to groupCreationView.js
 [fix] stopped group creation page from double submitting in groupCreationController.js
 
 In the brackets goes a broad category from the list below. After the brackets is a description. The commit message should always end with the name of the file being modified. If you are editing more than one file at a time for your feature, then make separate commits for each file.
