@@ -5,7 +5,7 @@ If working on a feature that is closely spread between multiple files, then add 
 ### Example messages
 [feat] add HTML and styling to view.js
 
-[fix] stop group creation page from double submitting in /views
+[fix] stop group creation page from double submitting in /views/
 
 ### Tags
 [feat] - new feature for the user, not a new feature for build script
