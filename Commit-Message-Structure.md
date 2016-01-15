@@ -2,12 +2,12 @@ Commit messages should start with a tag, follow with a present-tense message, an
 
 If working on a feature that is closely spread between multiple files, then add submit them into a single commit and put the name of the folder at the end of your commit message.
 
-# Example messages
+### Example messages
 [feat] add HTML and styling to view.js
 
 [fix] stop group creation page from double submitting in /views
 
-# Tags
+### Tags
 [feat] - new feature for the user, not a new feature for build script
 
 [fix] - bug fix for the user, not a fix to a build script
