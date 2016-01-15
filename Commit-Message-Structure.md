@@ -1,6 +1,7 @@
-Commit Message Structure: [subject of change] added x to x.js
+# Commit Message Structure
+[subject of change] added x to x.js
 
-Example messages:
+# Example messages
 [feat] Added HTML and styling to groupCreationView.js
 [fix] stopped group creation page from double submitting in groupCreationController.js
 
