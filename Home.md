@@ -8,9 +8,9 @@ In the brackets goes a broad category from the list below. After the brackets is
 
 If you are working on a feature that is closely spread between multiple files, then you can roll them into a single commit and put the name of the folder at the end of your commit message.
 
-[feat] (new feature for the user, not a new feature for build script)
+[\feat] (new feature for the user, not a new feature for build script)
 
-[fix] (bug fix for the user, not a fix to a build script)
+[\fix] (bug fix for the user, not a fix to a build script)
 
 [doc] (changes to the documentation)
 
