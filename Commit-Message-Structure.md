@@ -8,6 +8,8 @@ If working on a feature that is closely spread between multiple files, then add 
 [fix] stop group creation page from double submitting in /views/
 
 ### Tags
+[merge] - merging from development branch to master
+
 [feat] - new feature for the user, not a new feature for build script
 
 [fix] - bug fix for the user, not a fix to a build script
