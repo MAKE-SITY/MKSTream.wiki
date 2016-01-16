@@ -35,3 +35,7 @@ Update your branch by pushing to it:
 
 Make a pull request to the development branch.
 Then make a pull request to the development branch for review. 
+
+On your fork, maintain both a master and a development branch.
+After you have a pull request approved and wish to continue working, update your local master and local development branch to reflect most updated version.
+*You only change your master branch whenever you're pulling a new version of the app. No work is done on your local master.
