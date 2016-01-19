@@ -25,3 +25,5 @@ If working on a feature that is closely spread between multiple files, then add 
 [chore] - updating grunt tasks etc; no production code change
 
 [structure] - adding directories/files for later use
+
+[delete] - removing files and directories
