@@ -8,9 +8,13 @@ Git workflow:
 Make a fork:
 
 Create a fork from the main repo to your github profile.
-Clone the repo to your machine from your fork. IMPORTANT: DO NOT CLONE THE MAIN REPO! THIS ANGERS THE SCRUM MALEK
+
+Clone the repo to your machine from your fork. IMPORTANT: DO NOT CLONE THE MAIN REPO! THIS ANGERS THE SCRUM TYLER
+
 Add a remote. 
+
 After pulling down the repo, add a remote:
+
 git remote add upstream [git url of the master repo] .git 
 
 Make your own branch.
