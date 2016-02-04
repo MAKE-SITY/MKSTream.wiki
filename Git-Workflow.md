@@ -3,19 +3,13 @@
 
 
 
-
 Git workflow: 
-Make a fork:
 
-Create a fork from the main repo to your github profile.
+1. Fork the project to your personal github account.
+2. Clone the repo to your machine from your personal account. Be careful not to clone the repo from the MAKE-SITY account.
+3. Once cloned, add the master repo to your remote repos in your terminal:
 
-Clone the repo to your machine from your fork. IMPORTANT: DO NOT CLONE THE MAIN REPO! THIS ANGERS THE SCRUM TYLER
-
-Add a remote. 
-
-After pulling down the repo, add a remote:
-
-git remote add upstream [git url of the master repo] .git 
+git remote add upstream https://github.com/MAKE-SITY/MKSTream/
 
 Make your own branch.
 	git checkout -b [name of your branch]
