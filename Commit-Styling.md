@@ -14,16 +14,14 @@ If working on a feature that is closely spread between multiple files, then add 
 
 [fix] - bug fix for the user, not a fix to a build script
 
-[doc] - changes to the documentation
+[doc] - changes to the documentation such as README.md
 
 [style] - formatting, missing semi colons, css/html; no production code change
 
-[refactor] - refactoring production code, eg. renaming a variable
+[refactor] - refactoring production code such as renaming a variable, deleting / moving files
 
-[test] - adding missing tests, refactoring tests; no production code change
+[test] - any changes related to testing; no production code change
 
-[chore] - updating grunt tasks etc; no production code change
+[chore] - updating grunt tasks; no production code change
 
 [structure] - adding directories/files for later use
-
-[delete] - removing files and directories
