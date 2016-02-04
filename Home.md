@@ -8,6 +8,7 @@ TODO: LINK TO OTHER WIKI ARTICLES
 
 ### Tech stack
 TODO: ADD IMAGE OF TECH STACK
+
 Front-end:
 AngularJS
 jQuery
