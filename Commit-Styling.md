@@ -5,7 +5,7 @@ If working on a feature that is closely spread between multiple files, then add 
 ### Example messages
 [feat] add HTML and styling to view.js
 
-[fix] stop group creation page from double submitting in /views/
+[fix] stop group creation page from double submitting in /views
 
 ### Tags
 [merge] - merging from development branch to master
@@ -16,7 +16,7 @@ If working on a feature that is closely spread between multiple files, then add 
 
 [doc] - changes to the documentation
 
-[style] - formatting, missing semi colons, etc; no production code change
+[style] - formatting, missing semi colons, css/html; no production code change
 
 [refactor] - refactoring production code, eg. renaming a variable
 
