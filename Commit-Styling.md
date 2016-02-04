@@ -1,3 +1,4 @@
+### Summary
 Commit messages should start with a tag, follow with a present-tense message, and end with the file(s) being edited, preferably a single file per commit.  If editing more than one file at a time, make separate commits for each file.
 
 If working on a feature that is closely spread between multiple files, then add submit them into a single commit and put the name of the folder at the end of your commit message.
