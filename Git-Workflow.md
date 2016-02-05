@@ -16,6 +16,7 @@ bower components will automatically be installed after the node modules have bee
 `git pull --rebase upstream development`
 
 6) Create a separate branch from your own master specifying what you will be working on:
+
 `git checkout -b <branch name, ex: featureX>`
 
 **Always rebase from the development branch before pushing to your own remote!**
