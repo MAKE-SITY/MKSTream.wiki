@@ -15,16 +15,16 @@ bower components will automatically be installed after the node modules have bee
 
 `git pull --rebase upstream development`
 
-6) Create a separate branch from your own master specifying what you will be working on:
-
-`git checkout -b <branch name, ex: featureX>`
-
 **Always rebase from the development branch before pushing to your own remote!**
 It is recommended that you rebase often and periodically, such as in the beginning of the everyday. This will ensure your repo is up-to-date with the main development branch of our project. If you accidentally pushed to your own remote before rebasing, you can overwrite your previous push by a force push1. :
 
 `git push -f origin featureX`
 
-7) During development, please be mindful our commit style guidelines.  Commit often!  After committing, push the changes to your remote branch:
+6) Create a separate branch from your own master specifying what you will be working on:
+
+`git checkout -b <branch name, ex: featureX>`
+
+7) During development, please be mindful our commit style guidelines. Commit often! After committing, push the changes to your remote branch:
 
 `git push origin featureX`
 
