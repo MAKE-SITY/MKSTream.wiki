@@ -1,3 +1,5 @@
+### TODO: Mention HTML/CSS/JCS Prettify Sublime Text 2/3 plugin
+
 ### Indentation
 
 When writing any block of code that is logically subordinate to the line immediately before and after it, that block should be indented two spaces more than the surrounding lines
