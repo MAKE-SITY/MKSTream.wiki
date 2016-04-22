@@ -16,7 +16,7 @@ bower components will automatically be installed after the node modules have bee
 `git pull --rebase upstream development`
 
 **Always rebase from the development branch before pushing to your own remote!**
-It is recommended that you rebase often and periodically, such as in the beginning of the everyday. This will ensure your repo is up-to-date with the main development branch of our project. If you accidentally pushed to your own remote before rebasing, you can overwrite your previous push by a force push:
+It is recommended that you rebase often and periodically, such as in the beginning of the day. This will ensure your repo is up-to-date with the main development branch of our project. If you accidentally pushed to your own remote before rebasing, you can overwrite your previous push by a force push:
 
 `git push -f origin featureX`
 
